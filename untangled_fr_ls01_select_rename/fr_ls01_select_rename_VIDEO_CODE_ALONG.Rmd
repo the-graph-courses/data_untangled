@@ -273,17 +273,6 @@ yaounde %>%
 Le fait que le nouveau nom vienne en premier dans la fonction (**`rename(NEWNAME = OLDNAME)`**) est parfois déroutant. Vous devriez vous y habituer avec le temps.
 :::
 
-## Renommer dans `select()`
-
-Vous pouvez également renommer des colonnes tout en les sélectionnant :
-
-```{r, render = reactable_5_rows}
-# Sélectionnez `age` et `sex`, et renommez-les en `patient_age` et `patient_sex`
-yaounde %>% 
-  select(___________________, 
-         ___________________)
-```
-
 # Conclusion ! {.unnumbered}
 
 J'espère que cette première leçon vous a permis de voir à quel point les verbes {dplyr} sont intuitifs et utiles ! Ceci est la première d'une série de verbes de base pour la manipulation de données : rendez-vous à la prochaine leçon pour en savoir plus.
